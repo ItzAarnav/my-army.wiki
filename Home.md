@@ -6,6 +6,6 @@ We talk about all the features about this project.
 **About us & What we do** <br>
 First of all, there is only one developer behind this, and, well, the only thing we do is simulate DIGITAL wars, and DIGITAL weapons
 
-**PLEASE NOTE THAT IT IS DIGITAL WEAPONS NOT FAKE**
+**PLEASE NOTE THAT IT IS DIGITAL WEAPONS ARE FAKE**
 
 Enjoy!
